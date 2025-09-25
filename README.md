@@ -13,8 +13,8 @@ This setup supports development and production builds with separate configs.
 
 ### 1. Clone this repo
 ```bash
-git clone https://github.com/your-username/webpack-boilerplate.git
-cd webpack-boilerplate
+git clone https://github.com/your-username/webpack-template.git
+cd webpack-template
 
 ```
 ### 2. Install Dependencies
