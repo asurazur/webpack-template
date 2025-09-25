@@ -37,6 +37,12 @@ npm run build
 .
 ├── dist/                # Production build output
 ├── src/                 # Source files
+│   ├── assets/          # Assets files
+│   │   ├── fonts/       # Font files
+│   │   ├── images/      # Images files
+│   ├── components/      # Reusable UI files
+│   ├── js/              # Javascript files
+│   ├── styles/          # Stylesheets
 │   ├── index.js         # Entry point
 │   └── index.html       # HTML template
 ├── webpack.common.js    # Shared Webpack config
