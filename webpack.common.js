@@ -6,7 +6,7 @@ module.exports = {
   entry: "./src/index.js", // your app entry point
   output: {
     path: path.resolve(__dirname, "dist"),
-    filename: "main.js",
+    filename: "[name].[contenthash].js", // <-- important
     clean: true, // clean dist before build
   },
   plugins: [

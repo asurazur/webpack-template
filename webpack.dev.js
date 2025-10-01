@@ -11,7 +11,4 @@ module.exports = merge(common, {
     open: true,
     hot: true,
   },
-  output: {
-    filename: "bundle.js", // no hashing in dev
-  },
 });
